@@ -62,7 +62,7 @@ class _DetalheOcorrenciaScreenState extends State<DetalheOcorrenciaScreen> {
         child: Column(
           children: [
 
-            // 🔴 Card principal
+            // Card principal
             Container(
               padding: const EdgeInsets.all(16),
               decoration: BoxDecoration(
@@ -137,7 +137,7 @@ class _DetalheOcorrenciaScreenState extends State<DetalheOcorrenciaScreen> {
 
             const SizedBox(height: 20),
 
-            // 📄 Descrição
+            // Descrição
             Container(
               width: double.infinity,
               padding: const EdgeInsets.all(16),
@@ -169,7 +169,7 @@ class _DetalheOcorrenciaScreenState extends State<DetalheOcorrenciaScreen> {
 
             const SizedBox(height: 30),
 
-            // 🔘 Botões
+            // Botões
             Column(
               children: [
 
